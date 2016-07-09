@@ -4,7 +4,11 @@ A plugin is simply a folder which only contains a single file:
 
 └── index.js
 
-You're supposed to export a function which take `args` `_` as its arguments:
+If your folder is named `clone`, when user inputs `clone vuejs/vue` your plugin will be used.
+
+---
+
+To display some results, you're supposed to export a function which take `args` `_` as its arguments:
 
 ```js
 /**
@@ -29,3 +33,7 @@ module.exports = function (args, _) {
   ]
 }
 ```
+
+---
+
+Finally, move your folder to `~/.rem/plugins/`.
